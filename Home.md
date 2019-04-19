@@ -1,6 +1,8 @@
-# Traffic Light Management Wiki
+# Traffic Light System Wiki
 
-Welcome to the Traffic Light Management Wiki.
+<img src="https://raw.githubusercontent.com/mitgobla/Traffic-Improvement/master/docs/logo.png" width="256" height="256">
+
+Welcome to the Traffic Light System Wiki.
 
 This project was created for the [PAConsulting Raspberry Pi](https://www.paconsulting.com/events/raspberry-pi-competition/) competition where our aim was to produce an idea on a Raspberry Pi system that could transform travel and transport.
 
