@@ -2,9 +2,9 @@
 
 # Contents
 
-1. [Home](Home.md)
-2. [Team](Team.md)
-3. [Research](Research.md)
-4. [Materials](Materials.md)
-5. [Development](Development.md)
-6. [Setup](Setup.md)
+1. [Home](https://github.com/mitgobla/Traffic-Improvement/wiki/)
+2. [Team](https://github.com/mitgobla/Traffic-Improvement/wiki/Team)
+3. [Research](https://github.com/mitgobla/Traffic-Improvement/wiki/Research)
+4. [Materials](https://github.com/mitgobla/Traffic-Improvement/wiki/Materials)
+5. [Development](https://github.com/mitgobla/Traffic-Improvement/wiki/Development)
+6. [Setup](https://github.com/mitgobla/Traffic-Improvement/wiki/Setup)
