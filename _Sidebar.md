@@ -1,4 +1,4 @@
-[<img src="https://raw.githubusercontent.com/mitgobla/Traffic-Improvement/master/docs/logo.png" width="128" height="128">](Home.md)
+[<img src="https://raw.githubusercontent.com/mitgobla/Traffic-Improvement/master/docs/logo.png" width="128" height="128">](https://github.com/mitgobla/Traffic-Improvement/wiki/)
 
 # Contents
 
