@@ -9,3 +9,4 @@
 5. [Development](https://github.com/mitgobla/Traffic-Improvement/wiki/Development)
 6. [Materials](https://github.com/mitgobla/Traffic-Improvement/wiki/Materials)
 7. [Setup](https://github.com/mitgobla/Traffic-Improvement/wiki/Setup)
+8. [Conclusion](https://github.com/mitgobla/Traffic-Improvement/wiki/Conclusion)
