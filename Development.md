@@ -17,3 +17,9 @@ We programmed the simulation software in Python using a module called Simpy. Thi
 Furthermore, we stored information about different vehicles in JSON which enabled us to set a bias towards certain vehicles appearing at the traffic system. Vehicles have different lengths and acceleration speeds, therefore the data had ranges so the program could randomly select suitable vehicle properties.
 
 We then used MatPlotLib to display our results on a 3D graph. Furthermore, we programmed using Numpy and Scipy, an automatic "most efficient" line of best fit on the 3D graph which reflected the best timings to use for the traffic lights at a certain traffic level.
+
+However, this submission had many problems. The simulation was not accurate and we had no way to visualize the simulation process to find how to correct it. The Simpy module limited how accurate the simulation could be, so we looked into other options.
+
+### Final Submission
+
+We are extremely pleased to be invited to the PA Consulting Finals.
