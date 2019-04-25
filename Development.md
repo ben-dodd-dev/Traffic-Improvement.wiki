@@ -22,4 +22,10 @@ However, this submission had many problems. The simulation was not accurate and 
 
 ### Final Submission
 
-We are extremely pleased to be invited to the PA Consulting Finals.
+We are extremely pleased to be invited to the PA Consulting Finals. Using Github Project boards, we created notes on issues we had with the first version. This helped us keep organised while creating improvements for the final submission. 
+
+Our first major improvement was porting to Salabim from Simpy. This module comes with excellent tools for simulation such as monitoring and animation. These tools were vital for us to visualize what was going on during the simulation, allowing us to find errors much faster than before. Salabim also runs much faster than Simpy, meaning we could run multiple simulations for longer durations to produce accurate results.
+
+We also created a demo game using Pygame. This is to make it easier to visualize the simulated timings being used in a random environment. The vehicles in this game are coloured depending on how long they have been waiting at the traffic light.
+
+Moreover, we built a physical miniature traffic light to show how the Raspberry Pi would control the traffic lights using the simulation data.
