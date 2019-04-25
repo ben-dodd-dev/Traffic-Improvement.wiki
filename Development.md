@@ -8,3 +8,12 @@ The entire project was developed over these stages:
 2. First simulation programming for PA Consulting competition entry deadline.
 3. Re-write of simulation software, and development of demo program for the PA Consulting Finals.
 
+### First Submission
+
+**Explanation video: [https://youtu.be/tiH4ZLpnVOU](https://youtu.be/tiH4ZLpnVOU)**
+
+We programmed the simulation software in Python using a module called Simpy. This allows us to run long simulations almost instantly and receive results based on variables we were monitoring. We used vectors to determine the distances between two traffic lights, and many variables in an environment class to reflect on the conditions of the traffic system.
+
+Furthermore, we stored information about different vehicles in JSON which enabled us to set a bias towards certain vehicles appearing at the traffic system. Vehicles have different lengths and acceleration speeds, therefore the data had ranges so the program could randomly select suitable vehicle properties.
+
+We then used MatPlotLib to display our results on a 3D graph. Furthermore, we programmed using Numpy and Scipy, an automatic "most efficient" line of best fit on the 3D graph which reflected the best timings to use for the traffic lights at a certain traffic level.
