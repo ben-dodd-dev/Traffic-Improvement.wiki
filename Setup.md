@@ -4,7 +4,7 @@
 
 ### Hardware Setup
 
-1\. Setup the Raspberry Pi in headless mode. _Follow this guide [here](https://caffinc.github.io/2016/12/raspberry-pi-3-headless/)._
+1\. Set up the Raspberry Pi in headless mode. _Follow this guide [here](https://caffinc.github.io/2016/12/raspberry-pi-3-headless/)._
 
 2\. Connect to the Raspberry Pi using PuTTY or any other SSH software.
 
@@ -53,7 +53,7 @@
   python main.py
   ```
 
-4. You should see in terminal this output:
+4. You should see this output in terminal:
 
   ```bash
   # ...

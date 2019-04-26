@@ -4,7 +4,7 @@
 
 ### Primary Research
 
-Edward contacted numerous traffic light companies through e-mail to gain information on how current hired roadwork traffic light systems work. This information was vital for us to make sure our project would be useful to the current methods being used.
+Edward contacted numerous traffic light companies via e-mail to gain information on how current hired roadwork traffic light systems work. This information was vital for us to make sure our project would be useful, compared to the methods currently being used.
 
 Furthermore, Edward captured video footage of waiting at traffic lights at roadworks which allowed us to model our simulations based on what factors we could physically see in the video.
 
@@ -12,11 +12,11 @@ Furthermore, Edward captured video footage of waiting at traffic lights at roadw
 
 Ben researched into UK government documents about vehicle and road statistics. This information was used to create distributions based on the data, such as how drivers behave differently at varying speeds.
 
-Moreover, Ben looked into other factors such as the chances of someone being distracted, to the average speed reduction of vehicles during different weather conditions.
+Moreover, Ben looked into other factors such as the chances of someone being distracted, through to the average speed reduction of vehicles during different weather conditions.
 
 ## Sources
 
-Here are lists of all the documents we have used during the project and its development.
+Here is a list of all the documents we have used during the project and its development.
 
 ### Vehicle Statistics
 
@@ -36,4 +36,4 @@ Here are lists of all the documents we have used during the project and its deve
 2. [PyGame Documentation](https://www.pygame.org/docs/)
 3. [Flask Documentation](http://flask.pocoo.org/docs/1.0/)
 4. [Raspberry Pi Headless Setup Tutorial](https://caffinc.github.io/2016/12/raspberry-pi-3-headless/)
-5. _[Simpy Documentation](https://simpy.readthedocs.io/en/latest/) - No longer used_
+5. _[SimPy Documentation](https://simpy.readthedocs.io/en/latest/) - No longer used_

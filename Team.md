@@ -12,7 +12,7 @@ To see other projects and competitions we have participated in, please look at o
 
 ### Members
 
-Our team consists of two members. Although each of us worked mainly on individual parts, we all took part in developing the core components of the project.
+Our team consists of two members. Although each of us worked mainly on individual parts, we both took part in developing the core components of the project.
 
 **Edward Upton** ([engiego](https://www.github.com/engiego))
 
@@ -22,6 +22,6 @@ Our team consists of two members. Although each of us worked mainly on individua
 
 **Ben Dodd** ([mitgobla](https://www.github.com/mitgobla))
 
-- PyGame demo ([branch](https://github.com/mitgobla/Traffic-Improvement/tree/PyGame-Demonstration)).
+- PyGame demo ([branch](https://github.com/mitgobla/Traffic-Improvement/tree/PyGame-Demonstration))
 - Secondary Research
 - Simulation Programming (original)
